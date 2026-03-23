@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mon Profil</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg-text">19</div>
+    <nav class="nav">
+      <span class="nav__logo">MDP</span>
+      <ul class="nav__links">
+        <li><a href="#about">Bio</a></li>
+        <li><a href="#tennis">Tennis</a></li>
+        <li><a href="#studies">Études</a></li>
+        <li><a href="#origins">Origines</a></li>
+      </ul>
+    </nav>
+
+    <div class="hero__content">
+      <div class="hero__photo-wrap">
+        <div class="hero__photo-ring"></div>
+        <img class="hero__photo" src="images/profile.jpg" alt="Photo de profil" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+        <div class="hero__photo-placeholder">
+          <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="40" cy="30" r="18" fill="#fff" opacity="0.4"/>
+            <ellipse cx="40" cy="72" rx="28" ry="18" fill="#fff" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="hero__flag-strip">
+          <div class="flag fr"></div>
+          <div class="flag de"></div>
+          <div class="flag cf"></div>
+        </div>
+      </div>
+
+      <div class="hero__text">
+        <p class="hero__tag">— Chavenay, Yvelines</p>
+        <h1 class="hero__name">Mon<br/><span class="hero__name--accent">Profil</span></h1>
+        <p class="hero__sub">19 ans · IESEG School of Management · Joueur de tennis</p>
+        <a href="#about" class="hero__cta">Découvrir <span>↓</span></a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint">scroll</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="section__label">01 — À propos</div>
+    <div class="about__grid">
+      <div class="about__big-letter">A</div>
+      <div class="about__content">
+        <h2 class="section__title">Qui<br/>suis-je ?</h2>
+        <p class="about__text">
+          J'ai <strong>19 ans</strong>, je vis à <strong>Chavenay</strong> dans les Yvelines (78), et je suis étudiant en école de commerce. Passionné de sport, de cultures et d'échanges, je porte en moi trois héritages qui façonnent ma vision du monde.
+        </p>
+        <div class="about__stats">
+          <div class="stat"><span class="stat__num">19</span><span class="stat__label">ans</span></div>
+          <div class="stat"><span class="stat__num">3</span><span class="stat__label">cultures</span></div>
+          <div class="stat"><span class="stat__num">78</span><span class="stat__label">Yvelines</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TENNIS -->
+  <section class="section tennis" id="tennis">
+    <div class="section__label">02 — Sport</div>
+    <div class="tennis__inner">
+      <div class="tennis__visual">
+        <div class="tennis__ball"></div>
+        <div class="tennis__court">
+          <div class="tennis__court-line h"></div>
+          <div class="tennis__court-line v"></div>
+          <div class="tennis__court-line net"></div>
+        </div>
+      </div>
+      <div class="tennis__content">
+        <h2 class="section__title">Tennis<br/><span class="accent">& Sport</span></h2>
+        <p>
+          Le tennis est bien plus qu'un loisir — c'est une discipline de vie. Concentration, dépassement de soi, stratégie : chaque match est un nouveau défi. Je pratique régulièrement et le court est mon terrain d'expression favori.
+        </p>
+        <div class="tennis__tags">
+          <span class="tag">🎾 Compétiteur</span>
+          <span class="tag">⚡ Réactif</span>
+          <span class="tag">🧠 Stratège</span>
+          <span class="tag">💪 Endurant</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIES -->
+  <section class="section studies" id="studies">
+    <div class="section__label">03 — Études</div>
+    <div class="studies__grid">
+      <div class="studies__content">
+        <h2 class="section__title">IESEG<br/><span class="accent">School of<br/>Management</span></h2>
+        <p>
+          Étudiant à l'<strong>IESEG School of Management</strong>, campus de <strong>La Défense</strong> à Paris. Une école reconnue internationalement, au cœur du quartier d'affaires le plus dynamique d'Europe.
+        </p>
+        <p>
+          Ambition, rigueur et ouverture sur le monde — des valeurs que je retrouve aussi bien sur le court de tennis qu'en cours.
+        </p>
+      </div>
+      <div class="studies__badge">
+        <div class="badge__ring"></div>
+        <div class="badge__inner">
+          <div class="badge__school">IESEG</div>
+          <div class="badge__sub">School of<br/>Management</div>
+          <div class="badge__loc">📍 La Défense</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORIGINS -->
+  <section class="section origins" id="origins">
+    <div class="section__label">04 — Origines</div>
+    <h2 class="section__title origins__title">Mes<br/><span class="accent">Racines</span></h2>
+    <div class="origins__cards">
+
+      <div class="origin-card france">
+        <div class="origin-card__emoji">🇫🇷</div>
+        <div class="origin-card__country">France</div>
+        <div class="origin-card__desc">Né et grandi en France, à Chavenay dans les Yvelines. Ma culture de base, ma langue, mon quotidien.</div>
+        <div class="origin-card__bar"></div>
+      </div>
+
+      <div class="origin-card allemagne">
+        <div class="origin-card__emoji">🇩🇪</div>
+        <div class="origin-card__country">Allemagne</div>
+        <div class="origin-card__desc">Des origines allemandes qui m'apportent rigueur, précision et une double perspective européenne.</div>
+        <div class="origin-card__bar"></div>
+      </div>
+
+      <div class="origin-card centrafrique">
+        <div class="origin-card__emoji">🇨🇫</div>
+        <div class="origin-card__country">Centrafrique</div>
+        <div class="origin-card__desc">Des racines centrafricaines riches en chaleur humaine, en résilience et en fierté culturelle.</div>
+        <div class="origin-card__bar"></div>
+      </div>
+
+    </div>
+    <p class="origins__quote">"Porter plusieurs cultures en soi, c'est voir le monde en couleurs."</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer__content">
+      <span class="footer__name">Mon Profil · 2025</span>
+      <span class="footer__loc">📍 Chavenay, Yvelines</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
